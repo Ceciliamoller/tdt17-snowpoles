@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+myenv/
+.ipynb_checkpoints/
+
+# YOLO / Ultralytics output
+runs/
+weights/
+*.pt
+
+# System files
+.DS_Store
+
+# Large data
+data/
