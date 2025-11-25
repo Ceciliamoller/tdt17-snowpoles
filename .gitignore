@@ -12,6 +12,8 @@ myenv/
 runs/
 weights/
 *.pt
+training_runs/
+yolov8n.pt
 
 # System files
 .DS_Store
